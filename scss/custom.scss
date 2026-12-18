@@ -1,5 +1,3 @@
-@import "../node_modules/bootstrap/scss/bootstrap";
-
 $primary:#002A38;
 $seconday: #EE583f;
 $info: #D2DC62;
@@ -11,6 +9,26 @@ $btn-primary: #002A38;
 $btn-secondary:#EE583F;
 $btn-info: #D2DC62;
 
-$navbar-light:#EEEEEE;
-$navbar-active:#D2DC62;
-$navbar-hover: #EE583F;
+$nav-link-light:#EEEEEE;
+$nav-link-active:#D2DC62;
+$nav-link-hover: #EE583F;
+
+$card-text-bg-info: #D2DC62;
+
+$light:#E5E7EB;
+
+$h1: 30.052rem;
+$h2: 2.441rem;
+$h3: 1.953rem;
+$h4: 1.563rem;
+$h5: 1.25rem;
+$h6: 1rem;
+
+$card-height:100%;
+
+@import "../node_modules/bootstrap/scss/bootstrap";
+
+.container{
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
